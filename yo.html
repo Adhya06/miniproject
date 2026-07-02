@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="st.css">
+    <link rel="icon" href="images/favicon.png">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    rel="stylesheet">
+</head>
+<body>
+    <form>
+        <h1>Temperature conversion:</h1>
+        <input type="number" id="inp" placeholder="0"><br>
+
+        <input type="radio" id="CtoF" name="unit">
+        <label for="CtoF">Celsius -> Fahrenheit</label><br>
+        <input type="radio" id="FtoC" name="unit">
+        <label for="FtoC">Fahrenheit -> Celsius</label><br><br>
+
+        <button type="button" onclick="convert()">Submit</button>
+        <p id="result">Select an option!</p>
+    </form>
+    <script src="in.js"></script>
+</body>
+</html>
